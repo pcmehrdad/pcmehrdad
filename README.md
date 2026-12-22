@@ -20,6 +20,7 @@ Every service is containerized, configured by environment and ready to run as ma
 |---|---|
 | [proxmox-hetzner](https://github.com/ariadata/proxmox-hetzner) | Install Proxmox VE on Hetzner dedicated servers without a KVM console · 336★ |
 | [neo24.net](https://neo24.net) | Multi-chain payment watch for 32 chains (EVM, Bitcoin family, Tron, Solana, TON, Cardano, XRP) |
+| [neo-mirror](https://github.com/pcmehrdad/neo-mirror) | Lightweight pull-through cache for Docker/OCI registries and apt, dnf, apk mirrors — a small Nexus alternative, in Go |
 | [traefik-proxy-manager](https://github.com/ariadata/traefik-proxy-manager) | Web UI and control plane for Traefik: proxy hosts, ACME SSL, access lists, WAF, TCP/UDP streams |
 | [go-socks5-proxy](https://github.com/ariadata/go-socks5-proxy) | SOCKS5 server with user authentication, in Go |
 | [tongen](https://github.com/ariadata/tongen) | TON wallet address generator, in Go |
