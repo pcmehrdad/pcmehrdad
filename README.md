@@ -22,6 +22,9 @@ Every service is containerized, configured by environment and ready to run as ma
 | [neo24.net](https://neo24.net) | Multi-chain payment watch for 32 chains (EVM, Bitcoin family, Tron, Solana, TON, Cardano, XRP) |
 | [argo-mcp](https://github.com/pcmehrdad/argo-mcp) | Single-tenant MCP gateway in Go exposing Proxmox, Kubernetes, MikroTik, Cloudflare, Hetzner & more behind one bearer token with audit logging |
 | [neo-mirror](https://github.com/pcmehrdad/neo-mirror) | Lightweight pull-through cache for Docker/OCI registries and apt, dnf, apk mirrors — a small Nexus alternative, in Go |
+| [neo-cdn](https://github.com/pcmehrdad/neo-cdn) | Self-hosted public CDN in Go with an S3-compatible API, multi-master sync and on-the-fly image transforms |
+| [neo-fs](https://github.com/pcmehrdad/neo-fs) | Self-hosted multi-master file server in Go with tokenized download links and modular access rules |
+| [neo-proxy](https://github.com/pcmehrdad/neo-proxy) | HTTP + SOCKS5 proxy in Go that forwards through a single VLESS/VMess/Trojan/WireGuard link, with a TUN gateway mode |
 | [traefik-proxy-manager](https://github.com/ariadata/traefik-proxy-manager) | Web UI and control plane for Traefik: proxy hosts, ACME SSL, access lists, WAF, TCP/UDP streams |
 | [go-socks5-proxy](https://github.com/ariadata/go-socks5-proxy) | SOCKS5 server with user authentication, in Go |
 | [tongen](https://github.com/ariadata/tongen) | TON wallet address generator, in Go |
