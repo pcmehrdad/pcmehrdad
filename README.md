@@ -7,7 +7,7 @@
 ### Now
 
 - **CoinRocket** — DevOps & Infrastructure Engineer (Istanbul)
-- **Arzinja** — DevOps & Infrastructure Consultant: ≈210 VMs on 11 Proxmox hosts, 25 MikroTik routers on a WireGuard network, Talos Kubernetes, GitLab CI, a Go order-matching engine
+- **Arzinja** — DevOps & Infrastructure Consultant: 100+ VMs on 11 Proxmox hosts, 10+ MikroTik routers on a WireGuard network, Talos Kubernetes, GitLab CI, a Go order-matching engine
 - **Neo24.net** — my own product: reads 32 blockchains block by block and delivers incoming payments by API, WebSocket, webhook and Telegram
 
 ### How I build
