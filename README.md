@@ -29,6 +29,7 @@ Every service is containerized, configured by environment and ready to run as ma
 | [go-socks5-proxy](https://github.com/ariadata/go-socks5-proxy) | SOCKS5 server with user authentication, in Go |
 | [tongen](https://github.com/ariadata/tongen) | TON wallet address generator, in Go |
 | [dc-gitlab](https://github.com/ariadata/dc-gitlab) | GitLab CE with Docker Compose behind a reverse proxy |
+| [md-viewer-lite](https://github.com/ariadata/md-viewer-lite) | Offline Markdown viewer for Windows, in Rust and Tauri |
 
 More Docker Compose stacks at [github.com/ariadata](https://github.com/ariadata). Most of my work lives on a private Gitea; I publish tools here one by one.
 
